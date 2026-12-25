@@ -1,0 +1,74 @@
+.dark {
+  --background: #100f1c;
+  --foreground: #f4edf7;
+  --card: #191b29;
+  --card-foreground: #f4edf7;
+  --popover: #1d1a2b;
+  --popover-foreground: #f4edf7;
+  --primary: #f29acb;
+  --primary-foreground: #241526;
+  --secondary: #24382f;
+  --secondary-foreground: #e4f5e9;
+  --muted: #242235;
+  --muted-foreground: #b5aabd;
+  --accent: #b9a0ed;
+  --accent-foreground: #171322;
+  --destructive: #e46d85;
+  --border: #393047;
+  --input: #292538;
+  --ring: #e99bc9;
+  --radius: 0.85rem;
+}
+
+/* ZENX NEXUS — Cherry Blossom ambience */
+body {
+  background:
+    radial-gradient(ellipse at 12% 4%, rgba(61, 103, 76, .20), transparent 38%),
+    radial-gradient(ellipse at 88% 8%, rgba(205, 116, 173, .13), transparent 34%),
+    linear-gradient(145deg, #100f1c 0%, #151526 55%, #101b19 100%) fixed !important;
+  color: var(--foreground);
+}
+
+[class*="rounded"][class*="border"],
+[role="dialog"] {
+  border-color: rgba(220, 169, 211, .16) !important;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, .16);
+}
+
+pre, code, [class*="terminal"], [class*="console"] {
+  border-color: rgba(190, 137, 165, .28) !important;
+}
+
+button, a, [role="button"] {
+  transition: border-color .18s ease, background-color .18s ease, transform .18s ease;
+}
+
+button:hover, [role="button"]:hover {
+  border-color: rgba(242, 154, 203, .5);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    opacity: .32;
+    background-image:
+      radial-gradient(5px 7px at 12% 18%, rgba(245, 177, 216, .55) 35%, transparent 75%),
+      radial-gradient(4px 6px at 72% 32%, rgba(199, 177, 239, .42) 35%, transparent 75%),
+      radial-gradient(5px 7px at 42% 76%, rgba(245, 177, 216, .38) 35%, transparent 75%),
+      radial-gradient(3px 5px at 88% 84%, rgba(199, 177, 239, .38) 35%, transparent 75%);
+    animation: zenx-cherry-drift 22s ease-in-out infinite alternate;
+  }
+  @keyframes zenx-cherry-drift {
+    from { transform: translate3d(-.5%, -1%, 0) rotate(-1deg); }
+    to   { transform: translate3d(.8%, 1.5%, 0) rotate(1deg); }
+  }
+}
+
+:focus-visible {
+  outline-color: #f29acb !important;
+  outline-offset: 2px;
+}
