@@ -1,25 +1,20 @@
+
 # 🌸 ZENX NEXUS
 
 ### POWER YOUR WORLD. UNLEASH YOUR SERVER.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/ZENX-NEXUS-9B5DE5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/ZENX-NEXUS-9B5DE5?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pterodactyl-Panel-purple?style=for-the-badge](https://img.shields.io/badge/Pterodactyl-Panel-purple?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Themes-2-FF69B4?style=for-the-badge](https://img.shields.io/badge/Themes-2-FF69B4?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Installer-One--Click-success?style=for-the-badge](https://img.shields.io/badge/Installer-One--Click-success?style=for-the-badge)" />
-\</p>
+![ZENX NEXUS](https://img.shields.io/badge/ZENX-NEXUS-9B5DE5?style=for-the-badge&logo=github&logoColor=white)
+![Pterodactyl](https://img.shields.io/badge/Pterodactyl-Panel-purple?style=for-the-badge)
+![Themes](https://img.shields.io/badge/Themes-2-FF69B4?style=for-the-badge)
+![One Click Installer](https://img.shields.io/badge/Installer-One--Click-success?style=for-the-badge)
 
-\<p align="center">
-&#x20; A beautiful dual-theme visual experience for Pterodactyl Panel.
-\</p>
+A beautiful dual-theme visual experience for Pterodactyl Panel.
 
-\<p align="center">
-&#x20; \<b>Cherry Blossom 🌸 | End Dimension 🌌\</b>
-\</p>
+**🌸 Cherry Blossom | 🌌 End Dimension**
 
 ---
 
-# ✨ ABOUT THE PROJECT
+## ✨ ABOUT THE PROJECT
 
 **ZENX NEXUS** is a premium visual theme pack designed to transform the appearance of your Pterodactyl Panel.
 
@@ -44,9 +39,7 @@ A beautiful, atmospheric theme inspired by Minecraft Cherry Grove.
 
 **Theme ID:** `zenx-cherry`
 
-\<p align="center">
-&#x20; \<img src="assets/cherry-blossom-preview\.png" width="100%" alt="ZENX Cherry Blossom Theme Preview">
-\</p>
+![ZENX Cherry Blossom](assets/cherry-blossom-preview.png)
 
 ---
 
@@ -65,9 +58,7 @@ A dark and mysterious theme inspired by Minecraft's End Dimension.
 
 **Theme ID:** `zenx-end`
 
-\<p align="center">
-&#x20; \<img src="assets/end-dimension-preview\.png" width="100%" alt="ZENX End Dimension Theme Preview">
-\</p>
+![ZENX End Dimension](assets/end-dimension-preview.png)
 
 ---
 
